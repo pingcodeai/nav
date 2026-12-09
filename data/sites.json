@@ -270,6 +270,76 @@
       "tags": ["全栈生成", "WebContainer", "建站", "Vibe Coding"]
     },
     {
+      "slug": "codex",
+      "name": "OpenAI Codex",
+      "url": "https://openai.com/codex/",
+      "category": "coding",
+      "description": "OpenAI 官方编码 Agent！从任务拆解到代码实现都能接手",
+      "region": "overseas",
+      "apiReady": false,
+      "tags": ["OpenAI", "编码 Agent", "代码生成", "软件开发"]
+    },
+    {
+      "slug": "opencode",
+      "name": "OpenCode",
+      "url": "https://opencode.ai/",
+      "category": "coding",
+      "description": "开源终端编程 Agent！支持多家模型与主流代码编辑器",
+      "region": "overseas",
+      "apiReady": true,
+      "tags": ["开源", "命令行", "编码 Agent", "多模型"]
+    },
+    {
+      "slug": "kiro",
+      "name": "Kiro",
+      "url": "https://kiro.dev/",
+      "category": "coding",
+      "description": "AWS 推出的 AI IDE！先写规格，再由 Agent 分步实现",
+      "region": "overseas",
+      "apiReady": false,
+      "tags": ["AWS", "IDE", "规格驱动", "Agent"]
+    },
+    {
+      "slug": "antigravity",
+      "name": "Google Antigravity",
+      "url": "https://antigravity.google/",
+      "category": "coding",
+      "description": "Google 的 Agent 开发平台！可并行调度编码与浏览器任务",
+      "region": "overseas",
+      "apiReady": false,
+      "tags": ["Google", "IDE", "Agent", "开发平台"]
+    },
+    {
+      "slug": "augment-code",
+      "name": "Augment Code",
+      "url": "https://www.augmentcode.com/",
+      "category": "coding",
+      "description": "面向大型代码库的 AI 编程助手！擅长理解复杂项目上下文",
+      "region": "overseas",
+      "apiReady": false,
+      "tags": ["代码理解", "企业开发", "编码 Agent", "IDE"]
+    },
+    {
+      "slug": "tongyi-lingma",
+      "name": "通义灵码",
+      "url": "https://lingma.aliyun.com/",
+      "category": "coding",
+      "description": "阿里云 AI 编码助手！代码补全、问答和智能体编程一站完成",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["阿里云", "IDE 插件", "代码补全", "智能体编程"]
+    },
+    {
+      "slug": "codebuddy",
+      "name": "CodeBuddy",
+      "url": "https://www.codebuddy.ai/",
+      "category": "coding",
+      "description": "腾讯 AI 编程助手！支持 IDE、命令行和云端开发",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["腾讯", "IDE", "命令行", "云端开发"]
+    },
+    {
       "slug": "manus",
       "name": "Manus",
       "url": "https://manus.im/",
@@ -378,6 +448,36 @@
       "region": "china",
       "apiReady": true,
       "tags": ["开源", "RAG", "知识库", "文档解析"]
+    },
+    {
+      "slug": "coze",
+      "name": "扣子 Coze",
+      "url": "https://www.coze.cn/",
+      "category": "agent",
+      "description": "字节的 AI Agent 搭建平台！拖拽工作流就能发布机器人",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["字节跳动", "智能体", "工作流", "低代码"]
+    },
+    {
+      "slug": "flowith",
+      "name": "Flowith",
+      "url": "https://flowith.io/",
+      "category": "agent",
+      "description": "画布式 AI 工作空间！把复杂任务拆成节点逐步执行",
+      "region": "overseas",
+      "apiReady": false,
+      "tags": ["Agent", "画布", "任务编排", "知识管理"]
+    },
+    {
+      "slug": "openclaw",
+      "name": "OpenClaw",
+      "url": "https://openclaw.ai/",
+      "category": "agent",
+      "description": "开源个人 AI 助手！连接常用工具，在本地持续执行任务",
+      "region": "overseas",
+      "apiReady": true,
+      "tags": ["开源", "个人 Agent", "本地运行", "工具调用"]
     },
     {
       "slug": "anthropics-skills",
@@ -640,6 +740,56 @@
       "tags": ["开源", "自部署", "Ollama", "本地模型"]
     },
     {
+      "slug": "xinghuo",
+      "name": "讯飞星火",
+      "url": "https://xinghuo.xfyun.cn/",
+      "category": "chat",
+      "description": "科大讯飞的多模态助手！语音交互和中文办公场景拿手",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["科大讯飞", "语音交互", "多模态", "中文助手"]
+    },
+    {
+      "slug": "stepfun",
+      "name": "阶跃 AI",
+      "url": "https://www.stepfun.com/",
+      "category": "chat",
+      "description": "阶跃星辰官方 AI 助手！支持多模态问答与内容创作",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["阶跃星辰", "多模态", "对话助手", "内容创作"]
+    },
+    {
+      "slug": "zai",
+      "name": "Z.ai",
+      "url": "https://chat.z.ai/",
+      "category": "chat",
+      "description": "智谱 GLM 海外体验入口！可直接试用新一代开源模型",
+      "region": "overseas",
+      "apiReady": false,
+      "tags": ["智谱", "GLM", "海外版", "对话助手"]
+    },
+    {
+      "slug": "longcat",
+      "name": "LongCat",
+      "url": "https://longcat.chat/",
+      "category": "chat",
+      "description": "美团推出的 AI 助手！支持对话与多模态理解",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["美团", "多模态", "对话助手", "LongCat"]
+    },
+    {
+      "slug": "duck-ai",
+      "name": "Duck.ai",
+      "url": "https://duck.ai/",
+      "category": "chat",
+      "description": "注重隐私的免费 AI 对话！匿名使用多家主流模型",
+      "region": "overseas",
+      "apiReady": false,
+      "tags": ["DuckDuckGo", "隐私", "多模型", "免费"]
+    },
+    {
       "slug": "perplexity",
       "name": "Perplexity",
       "url": "https://www.perplexity.ai/",
@@ -760,6 +910,36 @@
       "tags": ["论文精读", "学术", "文献综述", "翻译"]
     },
     {
+      "slug": "quark-ai",
+      "name": "夸克 AI",
+      "url": "https://www.quark.cn/",
+      "category": "search",
+      "description": "阿里系 AI 搜索与问答！网页、文档和学习场景都能用",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["阿里", "AI 搜索", "问答", "浏览器"]
+    },
+    {
+      "slug": "nami-ai",
+      "name": "纳米 AI",
+      "url": "https://www.n.cn/",
+      "category": "search",
+      "description": "360 推出的 AI 搜索助手！聚合搜索与多步问答",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["360", "AI 搜索", "智能问答", "中文"]
+    },
+    {
+      "slug": "aminer",
+      "name": "AMiner",
+      "url": "https://www.aminer.cn/",
+      "category": "search",
+      "description": "学术搜索与科研助手！检索论文、追踪学者和研究趋势",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["学术搜索", "论文", "科研", "学者图谱"]
+    },
+    {
       "slug": "promptingguide",
       "name": "提示工程指南",
       "url": "https://www.promptingguide.ai/zh",
@@ -810,6 +990,16 @@
       "tags": ["提示词市场", "交易", "绘画提示词"]
     },
     {
+      "slug": "promptpilot",
+      "name": "PromptPilot",
+      "url": "https://promptpilot.volcengine.com/",
+      "category": "prompt",
+      "description": "火山引擎提示词优化工具！帮你改写、测试并管理提示模板",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["火山引擎", "提示词优化", "Prompt", "开发者工具"]
+    },
+    {
       "slug": "langgpt",
       "name": "LangGPT 结构化提示词",
       "url": "https://github.com/langgptai/LangGPT",
@@ -828,6 +1018,56 @@
       "region": "china",
       "apiReady": false,
       "tags": ["中文提示词", "快捷指令", "开源", "场景分类"]
+    },
+    {
+      "slug": "volcengine-ark",
+      "name": "火山方舟",
+      "url": "https://www.volcengine.com/product/ark",
+      "category": "platform",
+      "description": "火山引擎大模型服务平台！模型推理、精调与应用开发一站式",
+      "region": "china",
+      "apiReady": true,
+      "tags": ["火山引擎", "模型部署", "推理服务", "精调"]
+    },
+    {
+      "slug": "aliyun-bailian",
+      "name": "阿里云百炼",
+      "url": "https://bailian.console.aliyun.com/",
+      "category": "platform",
+      "description": "阿里云模型应用开发平台！在线调用、微调和部署模型服务",
+      "region": "china",
+      "apiReady": true,
+      "tags": ["阿里云", "模型部署", "模型微调", "API"]
+    },
+    {
+      "slug": "zhipu-bigmodel",
+      "name": "智谱开放平台",
+      "url": "https://bigmodel.cn/",
+      "category": "platform",
+      "description": "GLM 官方模型平台！提供 API 调用、模型微调与部署服务",
+      "region": "china",
+      "apiReady": true,
+      "tags": ["智谱", "GLM", "模型 API", "模型部署"]
+    },
+    {
+      "slug": "jan",
+      "name": "Jan",
+      "url": "https://www.jan.ai/",
+      "category": "platform",
+      "description": "开源本地 AI 助手！下载模型离线运行，也能连接云端 API",
+      "region": "overseas",
+      "apiReady": true,
+      "tags": ["开源", "本地模型", "离线运行", "API"]
+    },
+    {
+      "slug": "anythingllm",
+      "name": "AnythingLLM",
+      "url": "https://anythingllm.com/",
+      "category": "platform",
+      "description": "本地知识库与大模型一体化！桌面端和自托管部署都支持",
+      "region": "overseas",
+      "apiReady": true,
+      "tags": ["开源", "本地部署", "知识库", "RAG"]
     },
     {
       "slug": "huggingface",
@@ -898,6 +1138,16 @@
       "region": "overseas",
       "apiReady": true,
       "tags": ["工作流", "节点式", "本地部署", "开源", "Stable Diffusion"]
+    },
+    {
+      "slug": "runninghub",
+      "name": "RunningHub",
+      "url": "https://www.runninghub.cn/",
+      "category": "image",
+      "description": "ComfyUI 云端工作流平台！在线运行和分享节点式生图流程",
+      "region": "china",
+      "apiReady": true,
+      "tags": ["ComfyUI", "云端工作流", "在线生图", "社区"]
     },
     {
       "slug": "jimeng",
@@ -1280,6 +1530,26 @@
       "tags": ["降噪", "会议", "转录", "实时处理"]
     },
     {
+      "slug": "moyin",
+      "name": "魔音工坊",
+      "url": "https://www.moyin.com/",
+      "category": "audio",
+      "description": "中文 AI 配音与音频制作平台！适合短视频和有声内容创作",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["AI 配音", "中文 TTS", "短视频", "有声内容"]
+    },
+    {
+      "slug": "haimian-music",
+      "name": "海绵音乐",
+      "url": "https://www.haimian.com/",
+      "category": "audio",
+      "description": "字节推出的 AI 音乐创作工具！输入描述即可生成歌曲",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["字节跳动", "AI 作曲", "歌曲生成", "音乐创作"]
+    },
+    {
       "slug": "figma",
       "name": "Figma",
       "url": "https://www.figma.com/",
@@ -1380,6 +1650,36 @@
       "tags": ["设计 Agent", "品牌视觉", "海报", "国产"]
     },
     {
+      "slug": "modao",
+      "name": "墨刀 AI",
+      "url": "https://modao.cc/",
+      "category": "design",
+      "description": "国产在线原型与产品设计工具！AI 辅助生成页面和交互原型",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["原型设计", "AI 生成", "产品设计", "国产"]
+    },
+    {
+      "slug": "pixso",
+      "name": "Pixso",
+      "url": "https://pixso.cn/",
+      "category": "design",
+      "description": "国产在线协同设计平台！覆盖 UI 设计、原型与团队协作",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["UI 设计", "原型", "协作", "国产"]
+    },
+    {
+      "slug": "onlook",
+      "name": "Onlook",
+      "url": "https://onlook.com/",
+      "category": "design",
+      "description": "开源可视化 React 编辑器！直接在真实代码项目里改界面",
+      "region": "overseas",
+      "apiReady": true,
+      "tags": ["开源", "React", "可视化编辑", "代码优先"]
+    },
+    {
       "slug": "meshy",
       "name": "Meshy",
       "url": "https://www.meshy.ai/",
@@ -1448,6 +1748,16 @@
       "region": "overseas",
       "apiReady": true,
       "tags": ["2D 转 3D", "游戏资产", "人工质检", "建模"]
+    },
+    {
+      "slug": "chanjing",
+      "name": "蝉镜",
+      "url": "https://www.chanjing.cc/",
+      "category": "avatar",
+      "description": "AI 数字人视频生成平台！从脚本到口播短片一站制作",
+      "region": "china",
+      "apiReady": false,
+      "tags": ["数字人", "口播视频", "短视频", "国产"]
     },
     {
       "slug": "heygen",
@@ -1760,6 +2070,26 @@
       "tags": ["白板", "开源", "画图", "原型"]
     },
     {
+      "slug": "fast-ai",
+      "name": "fast.ai",
+      "url": "https://www.fast.ai/",
+      "category": "learn",
+      "description": "免费实战型深度学习课程！从真实项目入手边做边学",
+      "region": "overseas",
+      "apiReady": false,
+      "tags": ["深度学习", "课程", "实战", "免费"]
+    },
+    {
+      "slug": "microsoft-genai-beginners",
+      "name": "Generative AI for Beginners",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "category": "learn",
+      "description": "微软开源生成式 AI 入门课程！含课程讲解与动手示例",
+      "region": "overseas",
+      "apiReady": false,
+      "tags": ["微软", "生成式 AI", "开源课程", "实战"]
+    },
+    {
       "slug": "deeplearning-ai",
       "name": "DeepLearning.AI",
       "url": "https://www.deeplearning.ai/",
@@ -1828,6 +2158,16 @@
       "region": "overseas",
       "apiReady": false,
       "tags": ["课程", "Claude", "提示工程", "Agent"]
+    },
+    {
+      "slug": "winston-ai",
+      "name": "Winston AI",
+      "url": "https://gowinston.ai/",
+      "category": "detect",
+      "description": "面向教育与出版的 AI 内容检测工具！支持检测并生成来源报告",
+      "region": "overseas",
+      "apiReady": true,
+      "tags": ["AI 检测", "教育", "来源验证", "报告"]
     },
     {
       "slug": "gptzero",

@@ -15,7 +15,7 @@ import {
 import { assetUrl } from "@/utils/icon";
 
 const { data, loading, grouped, resolveUrl } = useSites();
-const { favoriteSet, has, toggle, prune } = useFavorites();
+const { favorites, has, toggle, prune } = useFavorites();
 const { isLight, toggleTheme } = useTheme();
 
 /** 深色头部用白字版 logo，亮色头部用黑字版 */
@@ -53,10 +53,11 @@ const matchedGroups = computed(() =>
 /** 真正渲染的分区，空分区直接不渲染 */
 const visibleGroups = computed(() => matchedGroups.value.filter(group => group.sites.length > 0));
 
-/** 置顶的收藏区，按数据原顺序排列 */
-const favoriteSites = computed(() =>
-  data.value.sites.filter(site => favoriteSet.value.has(site.slug))
-);
+/** 置顶的收藏区，按收藏先后排列，新收藏排在最后 */
+const favoriteSites = computed(() => {
+  const bySlug = new Map(data.value.sites.map(site => [site.slug, site]));
+  return favorites.value.flatMap(slug => bySlug.get(slug) ?? []);
+});
 
 /** 侧边栏只管分类跳转 */
 const filters = computed(() =>
@@ -128,8 +129,25 @@ function onDocumentPointerDown(event: PointerEvent) {
   engineOpen.value = false;
 }
 
-onMounted(() => document.addEventListener("pointerdown", onDocumentPointerDown));
-onUnmounted(() => document.removeEventListener("pointerdown", onDocumentPointerDown));
+/** 滚过一屏后显示回到顶部按钮 */
+const showBackTop = ref(false);
+function onWindowScroll() {
+  showBackTop.value = window.scrollY > window.innerHeight;
+}
+
+function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: motionReduced?.matches ? "instant" : "smooth" });
+}
+
+onMounted(() => {
+  document.addEventListener("pointerdown", onDocumentPointerDown);
+  window.addEventListener("scroll", onWindowScroll, { passive: true });
+  onWindowScroll();
+});
+onUnmounted(() => {
+  document.removeEventListener("pointerdown", onDocumentPointerDown);
+  window.removeEventListener("scroll", onWindowScroll);
+});
 
 function selectEngine(key: string) {
   currentEngine.value = key;
@@ -504,9 +522,71 @@ aria-hidden="true"
       </div>
     </div>
   </footer>
+
+  <Transition name="back-top">
+    <button
+      v-show="showBackTop"
+      type="button"
+      class="back-top"
+      aria-label="回到顶部"
+      title="回到顶部"
+      @click="scrollToTop"
+    >
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
+    </button>
+  </Transition>
 </template>
 
 <style scoped>
+.back-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  border: 1px solid rgb(var(--color-line));
+  background: rgb(var(--color-surface));
+  color: rgb(var(--color-ink));
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.18);
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.back-top:hover {
+  background: rgb(var(--color-hover-bg));
+  border-color: rgb(var(--color-hover-line));
+  color: rgb(var(--color-accent));
+}
+
+.back-top:focus-visible {
+  outline: 2px solid rgb(var(--color-accent));
+  outline-offset: 2px;
+}
+
+.back-top-enter-active,
+.back-top-leave-active {
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.back-top-enter-from,
+.back-top-leave-to {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+@media (max-width: 640px) {
+  .back-top {
+    right: 16px;
+    bottom: 16px;
+  }
+}
+
 .intro .wrap {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
