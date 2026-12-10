@@ -320,6 +320,16 @@
       "tags": ["代码理解", "企业开发", "编码 Agent", "IDE"]
     },
     {
+      "slug": "replit",
+      "name": "Replit",
+      "url": "https://replit.com/",
+      "category": "coding",
+      "description": "AI 云端开发平台！用自然语言构建、运行并部署应用",
+      "region": "overseas",
+      "apiReady": false,
+      "tags": ["云端 IDE", "AI Agent", "应用构建", "部署"]
+    },
+    {
       "slug": "tongyi-lingma",
       "name": "通义灵码",
       "url": "https://lingma.aliyun.com/",
@@ -448,16 +458,6 @@
       "region": "china",
       "apiReady": true,
       "tags": ["开源", "RAG", "知识库", "文档解析"]
-    },
-    {
-      "slug": "coze",
-      "name": "扣子 Coze",
-      "url": "https://www.coze.cn/",
-      "category": "agent",
-      "description": "字节的 AI Agent 搭建平台！拖拽工作流就能发布机器人",
-      "region": "china",
-      "apiReady": false,
-      "tags": ["字节跳动", "智能体", "工作流", "低代码"]
     },
     {
       "slug": "flowith",
@@ -2068,6 +2068,16 @@
       "region": "overseas",
       "apiReady": true,
       "tags": ["白板", "开源", "画图", "原型"]
+    },
+    {
+      "slug": "wispr-flow",
+      "name": "Wispr Flow",
+      "url": "https://wisprflow.ai/",
+      "category": "office",
+      "description": "跨应用 AI 语音输入！自然说话即可生成整理后的文字",
+      "region": "overseas",
+      "apiReady": false,
+      "tags": ["语音输入", "听写", "办公效率", "跨应用"]
     },
     {
       "slug": "fast-ai",
