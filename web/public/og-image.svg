@@ -10,7 +10,7 @@
   <circle cx="1100" cy="535" r="225" fill="#eeb18e" opacity=".3"/>
   <rect x="64" y="64" width="1072" height="502" rx="32" fill="#fffaf7" stroke="#e2d7cf" stroke-width="2"/>
   <rect x="96" y="107" width="14" height="38" rx="7" fill="#bc5232"/>
-  <text x="126" y="139" fill="#bc5232" font-family="Arial, PingFang SC, sans-serif" font-size="34" font-weight="700">PingCode AI</text>
+  <text x="126" y="139" fill="#bc5232" font-family="Arial, PingFang SC, sans-serif" font-size="34" font-weight="700">PiCode AI</text>
   <text x="96" y="308" fill="#2b211c" font-family="PingFang SC, Arial, sans-serif" font-size="86" font-weight="700">AI工具导航</text>
   <text x="100" y="380" fill="#7a685d" font-family="PingFang SC, Arial, sans-serif" font-size="30">精选好用的AI工具集</text>
   <path d="M100 440H1100" stroke="#e2d7cf" stroke-width="2"/>

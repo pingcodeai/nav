@@ -1,4 +1,4 @@
-const STORE_KEY = "pingcode-nav-favorites";
+const STORE_KEY = "picode-nav-favorites";
 
 /** 收藏的站点 slug 集合，模块级单例，全站共享同一份状态 */
 const favorites = ref<string[]>(read());

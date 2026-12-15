@@ -20,7 +20,7 @@ const { isLight, toggleTheme } = useTheme();
 
 /** 深色头部用白字版 logo，亮色头部用黑字版 */
 const brandLogo = computed(() =>
-  assetUrl(isLight.value ? "pingcode-logo-light.svg" : "pingcode-logo.svg")
+  assetUrl(isLight.value ? "picode-logo-light.svg" : "picode-logo.svg")
 );
 
 const keyword = ref("");
@@ -161,7 +161,7 @@ function selectEngine(key: string) {
     <div class="wrap nav-bar flex items-center justify-between gap-4 min-h-[60px]">
       <a
         class="nav-brand flex flex-none items-center gap-2 no-underline"
- href="https://pingcode.ai/"
+ href="https://picode.ai/"
         target="_blank"
         rel="noopener"
         :aria-label="data.meta.title"
@@ -169,7 +169,7 @@ function selectEngine(key: string) {
         <img
    class="brand-mark"
    :src="brandLogo"
-   alt="Pingcode.ai"
+   alt="Picode.ai"
    width="403"
    height="100"
           decoding="async"
@@ -217,7 +217,7 @@ function selectEngine(key: string) {
 
       <a
         class="promo-pill relative inline-flex h-[34px] flex-none items-center gap-1.5 overflow-hidden rounded-full border border-active-line bg-active-bg px-[14px] text-[13px] font-600 text-peach no-underline transition-colors duration-150 hover:bg-accent/20 hover:text-accent"
-        href="https://pingcode.ai/"
+        href="https://picode.ai/"
         target="_blank"
         rel="noopener"
       >
@@ -460,11 +460,11 @@ aria-hidden="true"
     <div class="wrap">
       <div class="footer-top">
         <div class="footer-brand">
-          <a href="https://pingcode.ai/" target="_blank" rel="noopener" aria-label="PingCode 首页">
+          <a href="https://picode.ai/" target="_blank" rel="noopener" aria-label="PiCode 首页">
             <img
               class="footer-logo"
               :src="brandLogo"
-              alt="Pingcode.ai"
+              alt="Picode.ai"
               width="403"
               height="100"
               loading="lazy"
@@ -750,7 +750,7 @@ aria-hidden="true"
   }
 }
 
-/* 页脚：结构与文案对齐 pingcode.ai 首页底部，配色沿用本站主题变量 */
+/* 页脚：结构与文案对齐 picode.ai 首页底部，配色沿用本站主题变量 */
 .site-footer {
   padding: 48px 0 24px;
   background-color: rgb(var(--color-header-bg));

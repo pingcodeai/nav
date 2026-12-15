@@ -1,4 +1,4 @@
-const STORE_KEY = "pingcode-nav-theme";
+const STORE_KEY = "picode-nav-theme";
 
 type Theme = "dark" | "light";
 

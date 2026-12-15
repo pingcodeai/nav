@@ -31,7 +31,7 @@ export interface SitesData {
   meta: {
     title: string;
     description: string;
-    /** 外链推广参数模板，如 "utm_source=pingcode"，留空则不拼接 */
+    /** 外链推广参数模板，如 "utm_source=picode"，留空则不拼接 */
     refTemplate: string;
     engines: SearchEngine[];
   };
